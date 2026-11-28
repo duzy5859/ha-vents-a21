@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vents / Blauberg A21",
+        "description": "Enter the IP address of your A21 ventilation unit.",
+        "data": {
+          "host": "Host (IP address)",
+          "port": "Port",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the unit."
+    },
+    "abort": {
+      "already_configured": "This unit is already configured."
+    }
+  }
+}

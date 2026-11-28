@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vents / Blauberg A21",
+        "description": "Podaj adres IP centrali wentylacyjnej A21.",
+        "data": {
+          "host": "Host (adres IP)",
+          "port": "Port",
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z centralą."
+    },
+    "abort": {
+      "already_configured": "Ta centrala jest już skonfigurowana."
+    }
+  }
+}

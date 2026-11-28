@@ -1,0 +1,11 @@
+{
+  "domain": "vents_a21",
+  "name": "Vents / Blauberg A21",
+  "codeowners": ["@duzy5859"],
+  "config_flow": true,
+  "documentation": "https://github.com/duzy5859/ha-vents-a21",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/duzy5859/ha-vents-a21/issues",
+  "version": "1.0.0"
+}
